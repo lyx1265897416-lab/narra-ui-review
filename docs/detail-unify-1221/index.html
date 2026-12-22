@@ -1,0 +1,209 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Narra 详情页版式统一（12-21）</title>
+<style>body{font-family:-apple-system,"PingFang SC",sans-serif;background:#111;color:#eee;margin:0;padding:20px}
+h1{font-size:22px} .sum{background:#1d1d1d;border-radius:10px;padding:14px 18px;line-height:1.7;max-width:980px}
+.sum b{color:#fff} .filters button{background:#333;color:#eee;border:0;border-radius:16px;padding:6px 14px;margin:12px 6px 12px 0;cursor:pointer}
+.filters button.on{background:#eee;color:#111} .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+.card{background:#1b1b1b;border-radius:10px;padding:10px} .hd b{display:block} .hd span{color:#999;font-size:12px}
+.pair{display:flex;gap:6px;margin-top:8px} figure{margin:0;flex:1} img{width:100%;border-radius:4px;display:block}
+figcaption{font-size:12px;color:#aaa;text-align:center;margin-top:3px} .tag{display:inline-block;font-size:12px;border-radius:10px;padding:2px 8px;margin-top:8px}
+p{font-size:13px;color:#ccc;margin:6px 0 0} .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}</style>
+<h1>Narra 详情页版式统一：全部按图 1（Meet Me Again）</h1>
+<div class="sum"><b>结论</b>：在架 63 部（中英文同一张图）。<b>40</b> 部片名本来就在安全区，直接用整幅定稿；<b>18</b> 部用已有定稿本地合成「图 1 规格」详情图（零费用）：片名贴顶的整幅下移、顶部（状态栏和黑色渐隐底下）镜像模糊补，片名略贴底的整幅上提 ≤3%；不缩小、不留黑边、不重画片名。<br>
+<b>5</b> 部片名太贴底（或上下都有字），本地只能靠上提整幅，会裁到人头（就是上午被否的做法），需要付费扩图 / 重排片名，<b>本轮没生成</b>，暂时维持现状，等确认花费。<br>
+规格：封面 3:4 顶到状态栏、全剧同一高度；片名上沿 ≥ 约 24%（让开返回键）、下沿 ≤ 约 87%（让开标签）；标签压在图片底部同一位置；主角一句话和简介收起时各最多两行（共用「展开」），演员头像、名字、主角 / 配角都在底部按钮上方。示意图里黄线 = 顶栏下沿，白色胶囊 = 标签位置。</div>
+<div class="filters"><button class="on" data-f="all">全部 63</button><button data-f="composite">本地合成 18</button><button data-f="pending">待付费 5</button><button data-f="asis">原图即符合 40</button><button data-f="shots">模拟器截图 10</button></div>
+<div class="grid" id="grid"><div class="card composite"><div class="hd"><b>泰坦军团：神盾驾驶员</b><span>Titan Corps: Pilots of Aegis · aegis</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/aegis_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/aegis_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 1–24%，整幅下移 23%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>第二人生：逆天技能</b><span>Second Life, Broken Skill · brokenskill</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/brokenskill_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/brokenskill_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 17–32%，整幅下移 7%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>擂台之下</b><span>Below the Ring · crackhigh</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/crackhigh_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/crackhigh_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 62–88%，整幅上提 1.5%，底部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>达肯：第十三道门</b><span>Darkon · Gates of the Thirteenth · darkon</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/darkon_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/darkon_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 15–31%，整幅下移 9%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>地下城开局，只有200点</b><span>Dungeon Boss on a Budget · dungeonboss</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/dungeonboss_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/dungeonboss_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 18–57%，整幅下移 6%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>公爵的附加条款</b><span>The Duke's Fine Print · fineprint</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/fineprint_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/fineprint_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 64–90%，整幅上提 3.0%，底部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>第一只吸血鬼，从1级开始</b><span>The First Vampire Starts at Level 1 · firstvamp</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/firstvamp_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/firstvamp_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 15–38%，整幅下移 9%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>破壳之日，诸国之惧</b><span>Born Small, Feared by Kingdoms · hatchling</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/hatchling_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/hatchling_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 4–33%，整幅下移 20%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>羽翼与地狱火</b><span>Wings & Hellfire · hellfire</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/hellfire_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/hellfire_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 7–28%，整幅下移 17%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>雪夜花草茶铺</b><span>The Snowbound Tea Shop · herbshop</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/herbshop_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/herbshop_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 6–28%，整幅下移 18%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>谁请她来的</b><span>Who Invited Her? · invited</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/invited_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/invited_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 9–33%，整幅下移 15%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>今天不要上班，咪养你</b><span>No Work Today, Mii's Got You · mii</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/mii_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/mii_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 3–25%，整幅下移 21%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>隔壁吸血鬼使唤不动我</b><span>My Vampire Neighbor Can't Compel Me · nextdoor</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/nextdoor_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/nextdoor_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 50–90%，整幅上提 3.0%，底部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>雨停之前，书店不打烊</b><span>Open Till the Rain Stops · rainshop</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/rainshop_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/rainshop_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 9–35%，整幅下移 15%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>天坠异客</b><span>Skyfall Outsider · skyfall</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/skyfall_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/skyfall_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 13–37%，整幅下移 11%，顶部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>我七年前的情书，被他在电台当众念了</b><span>Seven Years Late, Valentine · valentine</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/valentine_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/valentine_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 70–90%，整幅上提 3.0%，底部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>嫁进死对头家那天，他问谁伤了我</b><span>The Bratva Heir's Bargain Bride · vows</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/vows_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/vows_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 70–90%，整幅上提 3.0%，底部镜像模糊补</p></div><div class="card composite"><div class="hd"><b>松林过夜，篝火不熄</b><span>A Fire in the Pines · wildcamp</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/wildcamp_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/wildcamp_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#2e7d32">本地合成新详情图</div><p>片名 6–32%，整幅下移 18%，顶部镜像模糊补</p></div><div class="card pending"><div class="hd"><b>觉醒者：等级与宿敌</b><span>Awakened: Rank & Rival · academia</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/academia_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/academia_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#c62828">待付费扩图（本轮未改）</div><p>上下都有字（顶部 AWAKENED + 底部 RANK & RIVAL），挪哪边都压字</p></div><div class="card pending"><div class="hd"><b>午夜家规</b><span>House Rules · dorian</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/dorian_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/dorian_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#c62828">待付费扩图（本轮未改）</div><p>片名下沿 93%，要上提 6%，会裁到后排女生头顶</p></div><div class="card pending"><div class="hd"><b>下一世，由我定制</b><span>My Next Life, Made to Order · madetoorder</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/madetoorder_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/madetoorder_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#c62828">待付费扩图（本轮未改）</div><p>片名下沿 94%，要上提 7%，会裁到人物头发</p></div><div class="card pending"><div class="hd"><b>骂过的门神成了我假男友</b><span>Fake Dating the Goalie · offside</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/offside_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/offside_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#c62828">待付费扩图（本轮未改）</div><p>片名下沿 97%，要上提 10%，会裁到男主头顶</p></div><div class="card pending"><div class="hd"><b>冲绳之翼</b><span>Wings Over Okinawa · okinawa</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/okinawa_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/okinawa_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#c62828">待付费扩图（本轮未改）</div><p>片名下沿 96%，要上提 9%，会裁到两人头顶</p></div><div class="card asis"><div class="hd"><b>互为不在场证明</b><span>Alibi for Two · alibi</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/alibi_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/alibi_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>五秒之外</b><span>Five Seconds Away · aubade</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/aubade_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/aubade_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>替嫁</b><span>The Bride Who Wasn't Her · bride</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/bride_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/bride_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>她还在线上</b><span>Still On the Line · deadair</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/deadair_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/deadair_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>被魔王抢走了</b><span>Stolen by the Demon King · demonking</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/demonking_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/demonking_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>龙王的蛋，在我手里破壳了</b><span>His Dragon Hatched in My Hands · dragonegg</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/dragonegg_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/dragonegg_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>龙后召来的，怎么是我？</b><span>Summoned for the Dragon Queen · dragonqueen</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/dragonqueen_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/dragonqueen_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>继承一切的猫</b><span>The Cat Who Inherited Everything · earlgrey</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/earlgrey_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/earlgrey_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>被抹掉的继承人</b><span>The Heir They Erased · erased</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/erased_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/erased_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>精灵王子来讨债那晚，我听见了他的真名</b><span>The Fae Prince's Mortal Bargain · faebargain</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/faebargain_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/faebargain_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>女神缺个反派</b><span>The Goddess Needs a Villain · goddessvillain</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/goddessvillain_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/goddessvillain_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>离婚前，他听见我心声</b><span>Open Book · hear</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/hear_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/hear_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>地平线岛：未登记者</b><span>Horizon Isle: Unregistered · heroacad</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/heroacad_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/heroacad_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>以前登记为「贴底」，实测片名 65–83%，直接用整幅定稿</p></div><div class="card asis"><div class="hd"><b>他听不见我的心跳</b><span>He Can't Hear My Heart · hush</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/hush_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/hush_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>三位狼王子，手腕上都是我画的印</b><span>Three Lycan Princes Wear My Mark · inked</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/inked_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/inked_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>三真四假</b><span>Four Liars, One Island · island</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/island_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/island_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>订婚夜，他闻到了我</b><span>Engaged Tonight · kael</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/kael_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/kael_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>他只记得我最后一句话</b><span>He Dies at Midnight, Again · lastword</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/lastword_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/lastword_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>别信这段直播</b><span>Don't Trust This Feed · lena</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/lena_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/lena_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>与狼为伍</b><span>Running with Wolves · magnus</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/magnus_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/magnus_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>午夜前别摘面具</b><span>Before the Mask · mask</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/mask_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/mask_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>下一世，换个活法</b><span>Next Life, New Build · newbuild</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/newbuild_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/newbuild_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>以前登记为「贴顶」，实测片名 27–48%，直接用整幅定稿</p></div><div class="card asis"><div class="hd"><b>末班卧铺，一路向北</b><span>The Last Sleeper North · nighttrain</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/nighttrain_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/nighttrain_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>中午前嫁给我</b><span>Married by Noon · noon</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/noon_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/noon_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>他本该毁了我</b><span>He Was Written to Ruin Me · offscript</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/offscript_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/offscript_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>一项属性称霸天下</b><span>One Stat to Rule Them All · onestat</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/onestat_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/onestat_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>我没写完的书，成了凶手的计划</b><span>The Detective's Prime Suspect · proof</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/proof_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/proof_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>这次，不是演的</b><span>Not Pretending This Time · rafael</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/rafael_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/rafael_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>被头狼当众拒绝后，狼王来接我了</b><span>The Luna He Cut Loose · rejectmate</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/rejectmate_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/rejectmate_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>重生在婚礼前，我把新郎还给伴娘</b><span>Reborn Before I Do · rewind</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/rewind_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/rewind_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>人鱼王子的假新娘</b><span>The Sea Prince's Almost Bride · rian</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/rian_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/rian_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>被甩当晚，系统逼我一夜花光一百万</b><span>The Valet Billionaire System · richsystem</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/richsystem_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/richsystem_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>今天，再喜欢我一次</b><span>Meet Me, Again · rowan</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/rowan_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/rowan_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>召来七人，只选六人</b><span>Seven Summoned, Six Chosen · sixchosen</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/sixchosen_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/sixchosen_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>大明星应征了我的室友招募</b><span>A Celebrity Answered My Roommate Ad · starmate</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/starmate_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/starmate_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>被赶出豪门三年，他们求来的大佬全是我</b><span>His Ex-Wife Has Three Names · threenames</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/threenames_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/threenames_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>离婚生效那天，金总才知道他签过字</b><span>Too Late, Mr. Kingsley · toolate</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/toolate_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/toolate_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>只有你记得他</b><span>Only You Remember Him · unseen</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/unseen_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/unseen_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>今晚十点，谁选你</b><span>The Villa · villa</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/villa_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/villa_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>片名本来就在安全区，用整幅定稿</p></div><div class="card asis"><div class="hd"><b>被判通敌后，元帅亡妹的龙选了我</b><span>The Marshal's Condemned Rider · wingbound</span></div>
+<div class="pair"><figure><img loading="lazy" src="img/wingbound_before.jpg"><figcaption>改前</figcaption></figure>
+<figure><img loading="lazy" src="img/wingbound_after.jpg"><figcaption>改后</figcaption></figure></div>
+<div class="tag" style="background:#555">原图即符合，直接用定稿</div><p>以前登记为「贴底」，实测片名 66–81%（和 Meet Me Again 一样），直接用整幅定稿</p></div></div>
+<h2 id="shots-h">模拟器截图（iPhone 17 Pro，本地中转按新后端逻辑改写测试数据；英文在前）</h2><div class="shots" id="shots"><figure><img loading="lazy" src="shots/en_1_rowan_meet-me-again.jpg"><figcaption>en_1_rowan_meet-me-again</figcaption></figure><figure><img loading="lazy" src="shots/en_2_mii.jpg"><figcaption>en_2_mii</figcaption></figure><figure><img loading="lazy" src="shots/en_3_wingbound.jpg"><figcaption>en_3_wingbound</figcaption></figure><figure><img loading="lazy" src="shots/en_4_offside_pending.jpg"><figcaption>en_4_offside_pending</figcaption></figure><figure><img loading="lazy" src="shots/en_5_hellfire.jpg"><figcaption>en_5_hellfire</figcaption></figure><figure><img loading="lazy" src="shots/zh_1_rowan_meet-me-again.jpg"><figcaption>zh_1_rowan_meet-me-again</figcaption></figure><figure><img loading="lazy" src="shots/zh_2_mii.jpg"><figcaption>zh_2_mii</figcaption></figure><figure><img loading="lazy" src="shots/zh_3_wingbound.jpg"><figcaption>zh_3_wingbound</figcaption></figure><figure><img loading="lazy" src="shots/zh_4_offside_pending.jpg"><figcaption>zh_4_offside_pending</figcaption></figure><figure><img loading="lazy" src="shots/zh_5_hellfire.jpg"><figcaption>zh_5_hellfire</figcaption></figure></div>
+<script>document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
+const f=b.dataset.f;document.querySelectorAll('.card').forEach(c=>c.style.display=(f==='all'||c.classList.contains(f))?'':'none');
+document.getElementById('grid').style.display=f==='shots'?'none':'';});</script></html>
