@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Narra 详情页顶部去模糊 12-22</title><style>
+body{margin:0;background:#111;color:#eee;font:14px/1.5 -apple-system,"PingFang SC",sans-serif}
+header{position:sticky;top:0;z-index:2;background:#111e;backdrop-filter:none;padding:14px 20px;border-bottom:1px solid #333;display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+h1{font-size:18px;margin:0 0 4px} header p{margin:0;color:#aaa;max-width:860px}
+.cost{text-align:right;white-space:nowrap;font-size:13px;color:#ccc} .cost b{font-size:20px;color:#7f7}
+.row{display:grid;grid-template-columns:220px repeat(3,minmax(0,1fr));gap:14px;padding:18px 20px;border-bottom:1px solid #2a2a2a;align-items:start}
+.meta{display:flex;flex-direction:column;gap:6px} .meta b{font-size:16px} .meta span{color:#aaa;font-size:12px} .note{color:#ddd!important}
+figure{margin:0} img{width:100%;display:block;border-radius:6px;background:#000} figcaption{color:#999;font-size:12px;margin-top:4px;text-align:center}
+code{color:#9cf}
+@media(max-width:900px){.row{grid-template-columns:repeat(3,1fr)}.meta{grid-column:1/-1}}
+</style></head><body>
+<header><div><h1>详情页顶部去模糊 · 13 部重出（12-22）</h1>
+<p>这 13 部原来片名贴顶，12-21 本地合成时整幅下移、顶部用镜像 + 模糊补。现在顶部那段改成付费扩图续画真实画面；版式不变（下移量、裁底、片名位置都和线上一样），
+下移之后的定稿像素原样保留，人物、片名不动。第三列：红 = 状态栏，橙 = 返回键 / 顶栏，绿虚线 = 片名安全区 24%–87%，蓝 = 标签行；顶部黑→透明是 App 本来就有的线性渐隐（不是模糊）。
+其余 52 部在架剧详情图顶部本来就是真实画面，不用动；dorian / madetoorder / okinawa / offside / academia 5 部另有扩图在做，不在此页。点图看原尺寸。</p></div>
+<div class="cost">总花费<br><b>$1.000</b><br>28 次生成（wavespeed-ai/flux-fill-dev ×24、google/nano-banana-2.1/edit ×4）<br>上限 $1.50</div></header>
+<section class="row"><div class="meta"><b>泰坦军团：神盾驾驶员</b><span>Titan Corps: Pilots of Aegis · <code>aegis</code></span>
+<span>片名 1–24% → 下移 23% 后 24–47%（安全区 24–87%）</span>
+<span class="note">共出 4 张，用第 1 张（flux-fill）：蓝天白云和片名后的深蓝自然接上；模型在竖排 CORPS 上方多画了一个 E，已在本地用旁边的深蓝修掉（零费用）。其余 3 张（重复大字 / 接缝 / 线稿感）弃。云层细节比原图略平。</span></div>
+<figure><a href="img/aegis_live.jpg" target="_blank"><img loading="lazy" src="img/aegis_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/aegis.jpg" target="_blank"><img loading="lazy" src="img/aegis.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/aegis_mock.jpg" target="_blank"><img loading="lazy" src="img/aegis_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>第二人生：逆天技能</b><span>Second Life, Broken Skill · <code>brokenskill</code></span>
+<span>片名 17–32% → 下移 7% 后 24–39%（安全区 24–87%）</span>
+<span class="note">flux-fill 第 1 张。往上续出海港城墙、旗帜、海鸥和天空，无接缝。</span></div>
+<figure><a href="img/brokenskill_live.jpg" target="_blank"><img loading="lazy" src="img/brokenskill_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/brokenskill.jpg" target="_blank"><img loading="lazy" src="img/brokenskill.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/brokenskill_mock.jpg" target="_blank"><img loading="lazy" src="img/brokenskill_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>达肯：第十三道门</b><span>Darkon · Gates of the Thirteenth · <code>darkon</code></span>
+<span>片名 15–31% → 下移 9% 后 24–40%（安全区 24–87%）</span>
+<span class="note">共出 2 张，用第 1 张（flux-fill）。续出城门铁栅、紫旗和雪山；城墙上那个人原图就有（原来只露半截），不是新加的人物。</span></div>
+<figure><a href="img/darkon_live.jpg" target="_blank"><img loading="lazy" src="img/darkon_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/darkon.jpg" target="_blank"><img loading="lazy" src="img/darkon.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/darkon_mock.jpg" target="_blank"><img loading="lazy" src="img/darkon_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>地下城开局，只有200点</b><span>Dungeon Boss on a Budget · <code>dungeonboss</code></span>
+<span>片名 18–58% → 下移 6% 后 24–64%（安全区 24–87%）</span>
+<span class="note">flux-fill 第 1 张。续出蓝水晶王座厅和火把，左上的小哥布林剪影和原图画面里的一致。</span></div>
+<figure><a href="img/dungeonboss_live.jpg" target="_blank"><img loading="lazy" src="img/dungeonboss_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/dungeonboss.jpg" target="_blank"><img loading="lazy" src="img/dungeonboss.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/dungeonboss_mock.jpg" target="_blank"><img loading="lazy" src="img/dungeonboss_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>第一只吸血鬼，从1级开始</b><span>The First Vampire Starts at Level 1 · <code>firstvamp</code></span>
+<span>片名 15–38% → 下移 9% 后 24–47%（安全区 24–87%）</span>
+<span class="note">共出 3 张，用第 3 张（flux-fill，片名一起遮住再扩）。前两张顶部是一条平面剪影色带、看得出接缝。现在是月夜、蝙蝠和古堡，无接缝。</span></div>
+<figure><a href="img/firstvamp_live.jpg" target="_blank"><img loading="lazy" src="img/firstvamp_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/firstvamp.jpg" target="_blank"><img loading="lazy" src="img/firstvamp.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/firstvamp_mock.jpg" target="_blank"><img loading="lazy" src="img/firstvamp_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>破壳之日，诸国之惧</b><span>Born Small, Feared by Kingdoms · <code>hatchling</code></span>
+<span>片名 4–33% → 下移 20% 后 24–53%（安全区 24–87%）</span>
+<span class="note">共出 5 张，用第 5 张（nano-banana 2.1 edit）。flux-fill 3 张出现片名残影 / 平色带，nano 第一张天空偏浅有硬接缝；第二张用原图天空色占位，颜色接上。接缝处 70 像素是两张清晰图的交叉过渡（不是模糊），云底在这里淡入蓝天。</span></div>
+<figure><a href="img/hatchling_live.jpg" target="_blank"><img loading="lazy" src="img/hatchling_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/hatchling.jpg" target="_blank"><img loading="lazy" src="img/hatchling.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/hatchling_mock.jpg" target="_blank"><img loading="lazy" src="img/hatchling_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>羽翼与地狱火</b><span>Wings & Hellfire · <code>hellfire</code></span>
+<span>片名 7–28% → 下移 17% 后 24–45%（安全区 24–87%）</span>
+<span class="note">flux-fill 第 1 张。续出白色哥特尖塔、红旗和蓝天，羽毛接得上；扩出部分比原图（原图本身是 720 宽放大）略软一点。</span></div>
+<figure><a href="img/hellfire_live.jpg" target="_blank"><img loading="lazy" src="img/hellfire_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/hellfire.jpg" target="_blank"><img loading="lazy" src="img/hellfire.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/hellfire_mock.jpg" target="_blank"><img loading="lazy" src="img/hellfire_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>雪夜花草茶铺</b><span>The Snowbound Tea Shop · <code>herbshop</code></span>
+<span>片名 6–28% → 下移 18% 后 24–46%（安全区 24–87%）</span>
+<span class="note">第 2 张（flux-fill）。第 1 张天花板和下面有一道横向硬边，已弃。现在是木梁、挂着的干草药和串灯，无接缝。</span></div>
+<figure><a href="img/herbshop_live.jpg" target="_blank"><img loading="lazy" src="img/herbshop_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/herbshop.jpg" target="_blank"><img loading="lazy" src="img/herbshop.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/herbshop_mock.jpg" target="_blank"><img loading="lazy" src="img/herbshop_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>谁请她来的</b><span>Who Invited Her? · <code>invited</code></span>
+<span>片名 9–33% → 下移 15% 后 24–48%（安全区 24–87%）</span>
+<span class="note">flux-fill 第 1 张。续出水晶吊灯和宴会厅，无接缝。</span></div>
+<figure><a href="img/invited_live.jpg" target="_blank"><img loading="lazy" src="img/invited_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/invited.jpg" target="_blank"><img loading="lazy" src="img/invited.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/invited_mock.jpg" target="_blank"><img loading="lazy" src="img/invited_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>今天不要上班，咪养你</b><span>No Work Today, Mii's Got You · <code>mii</code></span>
+<span>片名 3–25% → 下移 21% 后 24–46%（安全区 24–87%）</span>
+<span class="note">共出 4 张，用第 4 张（nano-banana 2.1 edit）。flux-fill 3 张分别像线稿 / 重复片名 / 出现乱码字，弃。现在是厨房吊灯、木架和窗，暖光和原图一致；做了一次整体色调对齐（零费用）。</span></div>
+<figure><a href="img/mii_live.jpg" target="_blank"><img loading="lazy" src="img/mii_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/mii.jpg" target="_blank"><img loading="lazy" src="img/mii.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/mii_mock.jpg" target="_blank"><img loading="lazy" src="img/mii_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>雨停之前，书店不打烊</b><span>Open Till the Rain Stops · <code>rainshop</code></span>
+<span>片名 9–35% → 下移 15% 后 24–50%（安全区 24–87%）</span>
+<span class="note">flux-fill 第 1 张。续出书架、窗帘卷和雨夜窗外，无接缝。</span></div>
+<figure><a href="img/rainshop_live.jpg" target="_blank"><img loading="lazy" src="img/rainshop_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/rainshop.jpg" target="_blank"><img loading="lazy" src="img/rainshop.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/rainshop_mock.jpg" target="_blank"><img loading="lazy" src="img/rainshop_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>天坠异客</b><span>Skyfall Outsider · <code>skyfall</code></span>
+<span>片名 13–37% → 下移 11% 后 24–48%（安全区 24–87%）</span>
+<span class="note">第 2 张（flux-fill）。第 1 张顶部是一条平面城堡剪影带，已弃。现在是碎裂天幕和浮空岛，无接缝；左上浮岛细节略软。</span></div>
+<figure><a href="img/skyfall_live.jpg" target="_blank"><img loading="lazy" src="img/skyfall_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/skyfall.jpg" target="_blank"><img loading="lazy" src="img/skyfall.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/skyfall_mock.jpg" target="_blank"><img loading="lazy" src="img/skyfall_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section><section class="row"><div class="meta"><b>松林过夜，篝火不熄</b><span>A Fire in the Pines · <code>wildcamp</code></span>
+<span>片名 6–32% → 下移 18% 后 24–50%（安全区 24–87%）</span>
+<span class="note">flux-fill 第 1 张。续出松林和暮色天空，无接缝。</span></div>
+<figure><a href="img/wildcamp_live.jpg" target="_blank"><img loading="lazy" src="img/wildcamp_live.jpg"></a><figcaption>现在线上（顶部镜像 + 模糊）</figcaption></figure>
+<figure><a href="img/wildcamp.jpg" target="_blank"><img loading="lazy" src="img/wildcamp.jpg"></a><figcaption>新图（顶部扩图补真实画面）</figcaption></figure>
+<figure><a href="img/wildcamp_mock.jpg" target="_blank"><img loading="lazy" src="img/wildcamp_mock.jpg"></a><figcaption>新图 + 详情页示意</figcaption></figure></section>
+</body></html>
