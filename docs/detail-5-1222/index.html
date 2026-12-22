@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narra 详情页「图 1 规格」5 部重出候选 · 12-22</title>
+<style>
+  :root { --bg:#111214; --card:#1b1d21; --line:#2a2d33; --fg:#eceef2; --dim:#9aa0aa; --ok:#4cc38a; --warn:#f0b54a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.6 -apple-system,"PingFang SC","Helvetica Neue",sans-serif; }
+  header { position:sticky; top:0; z-index:10; display:flex; align-items:center; gap:20px; padding:14px 24px;
+           background:rgba(17,18,20,.94); border-bottom:1px solid var(--line); backdrop-filter:blur(8px); }
+  header h1 { font-size:17px; margin:0; font-weight:600; }
+  header .sub { color:var(--dim); font-size:12px; }
+  header .right { margin-left:auto; display:flex; align-items:center; gap:22px; }
+  .cost { text-align:right; }
+  .cost b { font-size:18px; }
+  .cost small { display:block; color:var(--dim); font-size:11px; }
+  .switch { display:flex; align-items:center; gap:8px; cursor:pointer; user-select:none; color:var(--dim); font-size:13px; }
+  .switch input { display:none; }
+  .track { width:40px; height:22px; border-radius:11px; background:#444; position:relative; transition:.2s; }
+  .track::after { content:""; position:absolute; top:3px; left:3px; width:16px; height:16px; border-radius:50%; background:#fff; transition:.2s; }
+  .switch input:checked + .track { background:var(--ok); }
+  .switch input:checked + .track::after { left:21px; }
+  main { padding:20px 24px 60px; max-width:1280px; margin:0 auto; }
+  .legend { color:var(--dim); font-size:12px; margin:0 0 18px; }
+  .legend span { display:inline-block; margin-right:16px; }
+  .sw { display:inline-block; width:12px; height:12px; vertical-align:-2px; margin-right:5px; border-radius:2px; }
+  .row { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px 18px; margin-bottom:22px; }
+  .row h2 { font-size:16px; margin:0 0 2px; }
+  .row h2 small { color:var(--dim); font-weight:400; margin-left:8px; font-size:13px; }
+  .row .how { color:var(--dim); font-size:12.5px; margin:0 0 12px; }
+  .cols { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; }
+  figure { margin:0; }
+  .frame { position:relative; width:100%; aspect-ratio:3/4; overflow:hidden; border-radius:8px; background:#000; }
+  .frame img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+  .ov { position:absolute; inset:0; pointer-events:none; }
+  body.nooverlay .ov { display:none; }
+  .fadeT { position:absolute; left:0; right:0; top:0; height:25%; background:linear-gradient(#000 0%, rgba(0,0,0,.55) 55%, rgba(0,0,0,0) 100%); }
+  .fadeB { position:absolute; left:0; right:0; bottom:0; height:25%; background:linear-gradient(rgba(0,0,0,0), #000); }
+  .nav { position:absolute; left:0; right:0; top:0; height:19.96%; background:rgba(255,70,70,.16); border-bottom:2px solid rgba(255,220,0,.75); }
+  .nav i { position:absolute; left:4%; top:2%; font-style:normal; font-size:10px; color:#ffe26a; }
+  .back { position:absolute; left:4.07%; width:8.14%; top:13.36%; aspect-ratio:1; border:2px solid rgba(255,255,255,.85); border-radius:50%; }
+  .pill { position:absolute; top:91.6%; height:5.34%; border-radius:999px; background:rgba(255,255,255,.22); border:1.5px solid rgba(255,255,255,.7); }
+  .safe { position:absolute; left:0; right:0; border-top:2px dashed var(--ok); }
+  .safe b { position:absolute; right:4px; top:-16px; font-size:10px; color:var(--ok); font-weight:600; }
+  .tband { position:absolute; right:0; width:5px; background:#4ea0ff; }
+  .tband.bad { background:#ff5a5a; }
+  figcaption { margin-top:8px; font-size:12.5px; color:var(--dim); }
+  figcaption b { color:var(--fg); font-weight:600; }
+  .tag { display:inline-block; font-size:11px; padding:0 7px; border-radius:9px; margin-left:6px; }
+  .tag.ok { background:rgba(76,195,138,.18); color:var(--ok); }
+  .tag.no { background:rgba(255,90,90,.18); color:#ff7b7b; }
+  .note { margin-top:4px; font-size:12px; color:#c3c7cf; }
+  .note.warn { color:var(--warn); }
+  footer { color:var(--dim); font-size:12px; max-width:1280px; margin:0 auto; padding:0 24px 40px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>详情页「图 1 规格」· 5 部重出候选</h1>
+    <div class="sub">每部一行：原封面 / 候选 1 / 候选 2。人物、脸、片名都是原图像素贴回，只有四周是模型扩出来的。</div>
+  </div>
+  <div class="right">
+    <label class="switch"><input type="checkbox" id="ovSwitch" checked><span class="track"></span>详情页示意</label>
+    <div class="cost"><b>总花费 $0.78</b><small>WaveSpeed 实付 · 28 次调用 · 上限 $1</small></div>
+  </div>
+</header>
+<main>
+  <p class="legend">
+    <span><i class="sw" style="background:rgba(255,70,70,.45)"></i>状态栏 + 返回键区（上 20%，黄线为下沿）</span>
+    <span><i class="sw" style="background:linear-gradient(#000,#666)"></i>App 顶部 / 底部黑色渐隐（各 25%）</span>
+    <span><i class="sw" style="background:rgba(255,255,255,.5)"></i>标签胶囊（91.6%–96.9%）</span>
+    <span><i class="sw" style="background:var(--ok)"></i>安全区线 24% / 87%（同 detail_unify_1221.py）</span>
+    <span><i class="sw" style="background:#4ea0ff"></i>片名实际范围（右边竖条，红色 = 出界）</span>
+  </p>
+  <div id="rows"></div>
+</main>
+<footer>
+  规格：1080×1440 JPEG，和 12-21 批次同尺寸。片名范围按原定稿 1% 网格量出的上下沿换算。还没上传媒体桶、没改代码，选定后由主会话处理。
+</footer>
+<script>
+const SAFE_T = 0.24, SAFE_B = 0.87;
+const ROWS = [
+  { id:'dorian', en:'House Rules', zh:'午夜家规',
+    how:'原片名下沿 93%。两张都是原图整体缩小 + 四周扩图（FLUX.1 Fill 遮罩扩图），下沿那条用原图倒影渐暗补（在 App 底部渐隐里）。',
+    orig:{ t:[[0.57,0.93]], note:'片名下沿 93%，压在标签胶囊上' },
+    c1:{ t:[[0.538,0.861]], scale:'90%', note:'原图 90%：左右各扩约 5%、顶部 2.5%，两侧扩出烛台、玫瑰和酒杯，人物最大。' },
+    c2:{ t:[[0.546,0.834]], scale:'80%', note:'原图 80%：四周留得更多，片名离标签更远，人物小一圈。' } },
+  { id:'madetoorder', en:'My Next Life, Made to Order', zh:'下一世，由我定制',
+    how:'原片名下沿 94.5%。亮色封面，下沿的云朵也交给模型画（FLUX.1 Fill）。',
+    orig:{ t:[[0.61,0.945]], note:'片名下沿 94.5%' },
+    c1:{ t:[[0.564,0.861]], scale:'88.5%', note:'原图 88.5%：左右扩出书架、羽毛笔和绿植，下沿是云朵和网点。' },
+    c2:{ t:[[0.568,0.836]], scale:'80%', warn:true, note:'原图 80%：两侧边缘有一层紫色网点雾化（风格和原图网点一致，但比候选 1 乱一点）；左下角有一团发糊的暖色物件，落在底部渐隐里。' } },
+  { id:'okinawa', en:'Wings Over Okinawa', zh:'冲绳之翼',
+    how:'原片名（含橙色尾迹）下沿 97%。FLUX 每次都在两侧加地勤人物、Seedream 会重排构图对不上缝，最后两张都用 Nano Banana 3 带遮罩扩图：机库钢梁、机翼、两人手臂都接上了，无新增人物。',
+    orig:{ t:[[0.585,0.97]], note:'片名下沿 97%，压满标签区' },
+    c1:{ t:[[0.528,0.859]], scale:'86%', note:'原图 86%：左右各扩 7%，机翼和钢梁顺出去，下沿补出夹克和地面。' },
+    c2:{ t:[[0.528,0.836]], scale:'80%', note:'原图 80%：机库全貌更完整，片名更靠中。' } },
+  { id:'offside', en:'Fake Dating the Goalie', zh:'骂过的门神成了我假男友',
+    how:'原片名下沿 97%。下沿那条不让模型画（模型在这条里会画小人 / 乱码字），用桌布往下拉伸渐暗补。',
+    orig:{ t:[[0.60,0.97]], note:'片名下沿 97%' },
+    c1:{ t:[[0.541,0.859]], scale:'86%', note:'FLUX.1 Fill：原图 86%，两侧接出幕布和发布会长桌。' },
+    c2:{ t:[[0.572,0.857]], scale:'77%', note:'Seedream 5.5 扩图 + 自动对齐贴回原图：顶部多出灯架和聚光灯，舞台感更强，人物小一圈。' } },
+  { id:'academia', en:'Awakened: Rank & Rival', zh:'觉醒者：等级与宿敌',
+    how:'上下都有字：顶部 AWAKENED:（1%–17%）+ 中下 RANK & RIVAL（50%–95%）。给了两种处理：两处都保留（整幅缩小放进安全区），或擦掉顶部、只留 RANK & RIVAL。',
+    orig:{ t:[[0.01,0.17],[0.50,0.95]], note:'顶部压状态栏、底部压标签' },
+    c1:{ t:[[0.288,0.385],[0.53,0.864]], scale:'61%', warn:true, note:'两处片名都保留：原图缩到 61%，AWAKENED 上沿 28.8%。四周补出长凳、靴子、黄底网格（Seedream 扩图），原图边上被裁的 R、L 由模型补全了，请看一眼字形。人物最小。' },
+    c2:{ t:[[0.46,0.856]], scale:'88%', warn:true, note:'只留 RANK & RIVAL：顶部 AWAKENED: 按蓝色字像素擦掉，由模型补回黄底网格，头发没动；R、L 同样补全。近看原字位置还有极淡的底色差（在状态栏渐隐下）。' } },
+];
+
+function overlay(t) {
+  const pills = [[18,20.36],[40.4,17.81],[60.2,22.9]].map(([l,w]) => `<div class="pill" style="left:${l}%;width:${w}%"></div>`).join('');
+  const bands = (t||[]).map(([a,b]) => `<div class="tband ${a < SAFE_T || b > SAFE_B ? 'bad' : ''}" style="top:${a*100}%;height:${(b-a)*100}%"></div>`).join('');
+  return `<div class="ov"><div class="fadeT"></div><div class="fadeB"></div>
+    <div class="nav"><i>状态栏 / 返回</i></div><div class="back"></div>${pills}
+    <div class="safe" style="top:${SAFE_T*100}%"><b>24%</b></div><div class="safe" style="top:${SAFE_B*100}%"><b>87%</b></div>${bands}</div>`;
+}
+function inSafe(t) { return t.every(([a,b]) => a >= SAFE_T && b <= SAFE_B); }
+function fig(src, label, d) {
+  const ok = inSafe(d.t);
+  const rng = d.t.map(([a,b]) => `${Math.round(a*1000)/10}%–${Math.round(b*1000)/10}%`).join(' + ');
+  return `<figure><div class="frame"><img src="${src}" alt="${label}" loading="lazy">${overlay(d.t)}</div>
+    <figcaption><b>${label}</b>${d.scale ? ' · 原图 ' + d.scale : ''} · 片名 ${rng}<span class="tag ${ok?'ok':'no'}">${ok?'在安全区':'出界'}</span>
+    <div class="note ${d.warn?'warn':''}">${d.note}</div></figcaption></figure>`;
+}
+document.getElementById('rows').innerHTML = ROWS.map(r => `<section class="row">
+  <h2>${r.zh}<small>${r.en} · ${r.id}</small></h2><p class="how">${r.how}</p>
+  <div class="cols">${fig(r.id + '_orig.jpg', '原封面（现 3:4 定稿）', r.orig)}${fig(r.id + '_c1.jpg', '候选 1', r.c1)}${fig(r.id + '_c2.jpg', '候选 2', r.c2)}</div>
+</section>`).join('');
+document.getElementById('ovSwitch').addEventListener('change', e => document.body.classList.toggle('nooverlay', !e.target.checked));
+</script>
+</body>
+</html>
